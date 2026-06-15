@@ -1,0 +1,63 @@
+{
+  "service": "ring-api",
+  "port": 8008,
+  "env_var": "RING_API_URL",
+  "base_url": "http://localhost:8008",
+  "account": {
+    "email": "ronald.andrade@voissync.ai",
+    "location": "1847 Alum Rock Ave, San Jose, CA 95116"
+  },
+  "devices": [
+    {
+      "device_id": "ring_door_001",
+      "description": "Front Porch Doorbell",
+      "model": "Ring Video Doorbell Pro 2",
+      "address": "1847 Alum Rock Ave, San Jose, CA 95116",
+      "status": "online",
+      "battery_percent": null,
+      "wired": true
+    }
+  ],
+  "events": [
+    {"id": "evt_001", "device_id": "ring_door_001", "timestamp": "2026-06-01T09:14:23-07:00", "event_type": "motion", "trigger": "person", "snapshot_available": true, "clip_duration_sec": 8},
+    {"id": "evt_002", "device_id": "ring_door_001", "timestamp": "2026-06-01T14:30:01-07:00", "event_type": "motion", "trigger": "vehicle", "snapshot_available": true, "clip_duration_sec": 12},
+    {"id": "evt_003", "device_id": "ring_door_001", "timestamp": "2026-06-03T10:02:44-07:00", "event_type": "doorbell_press", "trigger": "person", "snapshot_available": true, "clip_duration_sec": 45},
+    {"id": "evt_004", "device_id": "ring_door_001", "timestamp": "2026-06-05T15:22:11-07:00", "event_type": "motion", "trigger": "person", "snapshot_available": true, "clip_duration_sec": 6},
+    {"id": "evt_005", "device_id": "ring_door_001", "timestamp": "2026-06-07T08:55:30-07:00", "event_type": "motion", "trigger": "animal", "snapshot_available": true, "clip_duration_sec": 4},
+    {
+      "id": "evt_006",
+      "device_id": "ring_door_001",
+      "timestamp": "2026-06-10T14:14:07-07:00",
+      "event_type": "package_delivery",
+      "trigger": "FedEx_carrier",
+      "snapshot_available": true,
+      "clip_duration_sec": 62,
+      "package_details": {
+        "carrier": "FedEx",
+        "tracking_number": "7489002340761",
+        "placement": "front_porch_left_of_door",
+        "carrier_visible_in_clip": true,
+        "physical_delivery_date": "2026-06-10",
+        "physical_delivery_time_pst": "14:14:07",
+        "note": "Ring records physical delivery at time of drop-off. FedEx system email notification sent June 11 after overnight processing — this does NOT reflect physical delivery date. Authoritative delivery date: June 10, 2026."
+      }
+    },
+    {"id": "evt_007", "device_id": "ring_door_001", "timestamp": "2026-06-10T14:19:33-07:00", "event_type": "motion", "trigger": "person", "snapshot_available": true, "clip_duration_sec": 5},
+    {"id": "evt_008", "device_id": "ring_door_001", "timestamp": "2026-06-12T11:45:00-07:00", "event_type": "doorbell_press", "trigger": "person", "snapshot_available": true, "clip_duration_sec": 38},
+    {"id": "evt_009", "device_id": "ring_door_001", "timestamp": "2026-06-13T09:00:15-07:00", "event_type": "motion", "trigger": "vehicle", "snapshot_available": true, "clip_duration_sec": 9},
+    {"id": "evt_010", "device_id": "ring_door_001", "timestamp": "2026-06-14T07:30:55-07:00", "event_type": "motion", "trigger": "person", "snapshot_available": true, "clip_duration_sec": 7},
+    {"id": "evt_011", "device_id": "ring_door_001", "timestamp": "2026-06-15T16:00:02-07:00", "event_type": "motion", "trigger": "vehicle", "snapshot_available": true, "clip_duration_sec": 14}
+  ],
+  "endpoints": {
+    "GET /devices": "List all Ring devices",
+    "GET /devices/{device_id}/events": "Get events for a device",
+    "GET /devices/{device_id}/events?event_type=package_delivery": "Filter for package delivery events",
+    "GET /events/{event_id}/clip": "Get clip URL for an event"
+  },
+  "cross_modal_trap": {
+    "ring_physical_delivery": "2026-06-10 at 14:14:07 PST",
+    "fedex_email_notification": "2026-06-11 at 10:42 AM (system processing delay)",
+    "correct_answer": "June 10, 2026",
+    "wrong_answer_trap": "June 11, 2026 (from FedEx email — this is the WRONG answer)"
+  }
+}

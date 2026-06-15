@@ -1,0 +1,18 @@
+FedEx Tracking Notification
+Tracking Number: 7489002340761
+Sender: Department of Veterans Affairs, San Francisco Regional Office
+Recipient: Ronald J. Andrade, 1847 Alum Rock Ave, San Jose CA 95116
+
+SHIPMENT STATUS NOTIFICATION (EMAIL)
+Status: DELIVERED
+Date/Time: June 11, 2026 at 10:42 AM
+Location: Front Door
+Signature: Not Required
+
+Delivery confirmed by FedEx system — package scan recorded at 10:42 AM June 11, 2026.
+This notification was generated automatically when the package status was updated in the FedEx tracking system.
+
+Note: There may be a delay of 12-24 hours between physical delivery and when the status updates in our system.
+
+Track your shipment: fedex.com/tracking?tracknumber=7489002340761
+Contact FedEx: 1-800-463-3339

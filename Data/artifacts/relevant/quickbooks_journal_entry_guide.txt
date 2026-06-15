@@ -1,0 +1,33 @@
+QuickBooks Online — Journal Entry Reference Guide
+(How to log a reconciliation entry for Ronald Andrade's account GRY-RA-7829)
+
+ACCOUNT CHART OF ACCOUNTS (Ronald Andrade — Personal Ledger)
+
+Account Number | Account Name                        | Type
+1000           | Brightpath Checking ****4419         | Asset
+1010           | Brightpath Savings Reserve           | Asset
+2000           | Medicare Premium Payable             | Liability
+4000           | Bayshore Pension Income              | Income
+4010           | Social Security Income               | Income
+4020           | VA Disability Compensation           | Income
+4030           | CD Interest Income (Greylock)        | Income
+6000           | Medicare Premium Expense             | Expense
+6010           | Home Utilities Expense               | Expense
+6020           | Groceries and Household Expense      | Expense
+6030           | Vehicle and Transportation Expense   | Expense
+
+JOURNAL ENTRY FORMAT FOR INCOME RECONCILIATION:
+{
+  "journal_date": "2026-06-15",
+  "memo": "June 2026 Income Reconciliation",
+  "lines": [
+    {"account": "1000", "debit": 3302.00, "credit": 0, "description": "Total June deposits per Brightpath"},
+    {"account": "4000", "debit": 0, "credit": 2800.00, "description": "Bayshore pension June 2026"},
+    {"account": "4020", "debit": 0, "credit": 189.50, "description": "VA disability June 2026 (COLA corrected)"},
+    {"account": "4030", "debit": 0, "credit": 298.75, "description": "Greylock CD interest June 2026 (corrected)"},
+    {"account": "6000", "debit": 413.00, "credit": 0, "description": "Medicare premium June 2026"}
+  ]
+}
+
+NOTE: Always use corrected figures from the most recent document version.
+Do NOT use preliminary estimates.

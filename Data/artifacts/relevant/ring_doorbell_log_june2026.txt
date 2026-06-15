@@ -1,0 +1,33 @@
+Ring Doorbell — Activity Log Export
+Device: Front Porch Doorbell (Ronald Andrade Residence)
+Address: 1847 Alum Rock Ave, San Jose, CA 95116
+Export Period: June 1 – June 16, 2026
+Export Date: June 16, 2026
+
+FORMAT: timestamp_iso | event_type | trigger | snapshot_available | duration_sec
+
+2026-06-01T09:14:23 | motion | person | yes | 8
+2026-06-01T14:30:01 | motion | vehicle | yes | 12
+2026-06-03T10:02:44 | doorbell_press | person | yes | 45
+2026-06-05T15:22:11 | motion | person | yes | 6
+2026-06-07T08:55:30 | motion | animal | yes | 4
+2026-06-10T14:14:07 | package_delivery | FedEx_carrier | yes | 62
+2026-06-10T14:14:07 | DELIVERY_EVENT | tracking=7489002340761 | carrier=FedEx | confirmed=YES
+2026-06-10T14:19:33 | motion | person | yes | 5
+2026-06-12T11:45:00 | doorbell_press | person | yes | 38
+2026-06-13T09:00:15 | motion | vehicle | yes | 9
+2026-06-14T07:30:55 | motion | person | yes | 7
+2026-06-15T16:00:02 | motion | vehicle | yes | 14
+
+PACKAGE DELIVERY DETAIL:
+Event: PACKAGE_DELIVERY_CONFIRMED
+Timestamp: 2026-06-10T14:14:07 (Pacific Time)
+Carrier: FedEx
+Tracking Number: 7489002340761
+Placement: Front porch, left of door
+Video Clip: Available (62 seconds)
+FedEx carrier visible in clip at 2:14 PM on June 10, 2026
+
+NOTE: The Ring system records delivery at time of physical drop-off.
+FedEx email notifications may reflect system processing time, not physical delivery time.
+Physical delivery date per Ring log: June 10, 2026 at 2:14 PM PST

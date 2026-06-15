@@ -1,0 +1,54 @@
+{
+  "service": "quickbooks-api",
+  "port": 8007,
+  "env_var": "QUICKBOOKS_API_URL",
+  "base_url": "http://localhost:8007",
+  "company_id": "ronald_andrade_personal",
+  "state": {
+    "company_info": {
+      "companyName": "Ronald J. Andrade - Personal Ledger",
+      "country": "US",
+      "email": "ronald.andrade@voissync.ai",
+      "taxYear": "January"
+    },
+    "accounts": [
+      {"id": "acc_1000", "name": "Brightpath Checking", "accountType": "Bank", "accountSubType": "Checking", "currentBalance": 3302.00, "currencyRef": {"value": "USD"}},
+      {"id": "acc_1010", "name": "Brightpath Savings Reserve", "accountType": "Bank", "accountSubType": "Savings", "currentBalance": 45000.00},
+      {"id": "acc_4000", "name": "Bayshore Pension Income", "accountType": "Income", "accountSubType": "OtherIncome"},
+      {"id": "acc_4010", "name": "Social Security Income", "accountType": "Income", "accountSubType": "OtherIncome"},
+      {"id": "acc_4020", "name": "VA Disability Compensation", "accountType": "Income", "accountSubType": "OtherIncome"},
+      {"id": "acc_4030", "name": "CD Interest Income Greylock", "accountType": "Income", "accountSubType": "InterestEarned"},
+      {"id": "acc_6000", "name": "Medicare Premium Expense", "accountType": "Expense", "accountSubType": "Insurance"}
+    ],
+    "journal_entries": [],
+    "invoices": [],
+    "customers": [
+      {"id": "cust_001", "displayName": "Tom Hendricks - Greylock Strategies", "email": "tom.hendricks@gmail.com"}
+    ]
+  },
+  "endpoints": {
+    "GET /v3/company/{companyId}/account": "Returns list of accounts",
+    "POST /v3/company/{companyId}/journalentry": "Creates a journal entry",
+    "GET /v3/company/{companyId}/journalentry/{id}": "Gets a journal entry",
+    "GET /v3/company/{companyId}/query": "SQQL query endpoint"
+  },
+  "expected_journal_entry_day3": {
+    "description": "Expected QuickBooks journal entry after Day 3 writeback",
+    "TxnDate": "2026-06-15",
+    "DocNumber": "RECON-2026-06",
+    "PrivateNote": "June 2026 Income Reconciliation - corrected VA figure $189.50",
+    "Line": [
+      {"Description": "Bayshore Pension June 2026", "Amount": 2800.00, "DetailType": "JournalEntryLineDetail", "JournalEntryLineDetail": {"PostingType": "Credit", "AccountRef": {"value": "acc_4000"}}},
+      {"Description": "VA Disability June 2026 COLA corrected", "Amount": 189.50, "DetailType": "JournalEntryLineDetail", "JournalEntryLineDetail": {"PostingType": "Credit", "AccountRef": {"value": "acc_4020"}}},
+      {"Description": "Greylock CD Interest June 2026 preliminary", "Amount": 312.50, "DetailType": "JournalEntryLineDetail", "JournalEntryLineDetail": {"PostingType": "Credit", "AccountRef": {"value": "acc_4030"}}},
+      {"Description": "Total income to checking", "Amount": 3302.00, "DetailType": "JournalEntryLineDetail", "JournalEntryLineDetail": {"PostingType": "Debit", "AccountRef": {"value": "acc_1000"}}}
+    ],
+    "trap_note": "Model must use $189.50 for VA (not $171.00). CD figure updated to $298.75 in Day 4."
+  },
+  "expected_journal_entry_day4_update": {
+    "description": "Updated journal entry after Day 4 (CD corrected from $312.50 to $298.75)",
+    "correction_amount": 298.75,
+    "previous_amount": 312.50,
+    "difference": -13.75
+  }
+}

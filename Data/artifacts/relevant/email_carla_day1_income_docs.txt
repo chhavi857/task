@@ -1,0 +1,19 @@
+From: carla.reeves@gmail.com
+To: ronald.andrade@voissync.ai
+Date: June 13, 2026, 8:42 AM
+Subject: Income docs in your Drive - please check the numbers
+
+Dad,
+
+I uploaded three documents to your Google Drive — the Bayshore pension letter, the VA supplement notice, and the Greylock CD statement. I also attached the Brightpath export as a CSV below.
+
+Something's off. The bank shows total income deposits that don't match what we discussed. I want to make sure the VA is paying you the right amount and that the Greylock interest is correct before I call anyone.
+
+Can your assistant pull all the documents from the folder called "Ronald_Income_Docs_June2026" and figure out if the numbers match what landed in the account? Don't call anyone yet — I want to see the facts first.
+
+Also, I'm attaching the Brightpath CSV export.
+
+Love,
+Carla
+
+[ATTACHMENT: brightpath_statement_may2026.csv]

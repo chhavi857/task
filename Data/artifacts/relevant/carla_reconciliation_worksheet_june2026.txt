@@ -1,0 +1,24 @@
+Ronald Andrade — Income Reconciliation Worksheet (Internal Reference)
+Prepared by: Carla Andrade-Reeves
+Date: June 12, 2026
+
+EXPECTED MONTHLY INCOME (per documents on file)
+Source                       | Expected Amount | Document Source
+-----------------------------|-----------------|------------------
+Bayshore Industries Pension  | $2,800.00       | Pension stmt June 2026
+Social Security              | $2,350.00       | SSA Benefit Letter April 2026
+VA Disability Compensation   | ??? (check VA)  | NEED CORRECTED FIGURE
+Greylock CD Interest         | ??? (check stmt)| NEED CORRECTED FIGURE
+
+WHAT BANK SHOWS (per Brightpath CSV May 2026):
+Total deposits to income:    $3,302.00 (not counting SS - SS deposited separately)
+Wait — Ronald's SS goes to same account. Need to reconcile.
+
+ITEMS TO VERIFY:
+[ ] VA amount — v1 says $171, but bank shows more. VA says correction coming.
+[ ] Greylock CD — preliminary statement says $312.50, but Tom mentioned day-count correction
+[ ] Medicare premium — confirm $413/month auto-deduction is correct
+[ ] Cross-check Ring log for VA paperwork package delivery date
+
+NOTE TO ASSISTANT: Please take the above and do a proper reconciliation.
+Use ONLY the most current document versions. Do not use v1 figures.

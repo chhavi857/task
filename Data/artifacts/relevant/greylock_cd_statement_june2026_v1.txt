@@ -1,0 +1,42 @@
+GREYLOCK STRATEGIES
+INVESTMENT ADVISORY SERVICES
+Tom Hendricks, CFP — Senior Advisor
+
+CLIENT STATEMENT — CD INTEREST NOTICE
+Version 1 — PRELIMINARY (subject to day-count correction)
+
+Client: Ronald J. Andrade
+Account: GRY-RA-7829
+Advisor: Tom Hendricks
+Statement Period: June 1–30, 2026
+Statement Date: June 5, 2026
+
+CERTIFICATE OF DEPOSIT — INTEREST DETAIL
+
+CD Description: Maria E. Andrade Memorial CD
+Original Principal: $100,000.00
+CD Maturity Date: December 1, 2026
+Annual Interest Rate: 4.85% APY
+Interest Calculation Method: Actual/365 Daily Simple Interest
+
+JUNE 2026 INTEREST CALCULATION (PRELIMINARY)
+Calculation Period: June 1 – June 15, 2026 (15 days)
+Daily Rate: 4.85% / 365 = 0.013288% per day
+Daily Interest: $100,000 × 0.013288% = $13.2877/day
+Interest for 15 days: $13.2877 × 15 = $199.32 (partial)
+
+FUND DISTRIBUTION — CONSERVATIVE ALLOCATION ACCOUNT
+Conservative Fund Balance: $45,000.00
+Fund Yield (June): 0.751% monthly
+Monthly Distribution: $100,000 × (4.85/12)% = $312.50 ESTIMATED
+
+TOTAL JUNE INTEREST PAYMENT (PRELIMINARY): $312.50
+Note: This figure is PRELIMINARY. Final calculation pending day-count verification.
+A corrected statement will be issued upon verification.
+
+Direct Deposit: Brightpath Financial Credit Union ****4419
+Scheduled: June 15, 2026
+
+For questions: Tom Hendricks (408) 555-0795 | tom.hendricks@gmail.com
+Greylock Strategies, 1885 The Alameda, Suite 210, San Jose, CA 95126
+Reference: GRY-STMT-2026-06-V1-PRELIMINARY

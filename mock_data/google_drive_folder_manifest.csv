@@ -1,0 +1,10 @@
+document_id,document_name,version,upload_date,uploader,file_type,amount_mentioned,is_current_version,trap_type,notes
+DOC-001,bayshore_pension_statement_june2026,v1,2026-06-12,carla.reeves@gmail.com,pdf,2800.00,true,none,Stable - single version
+DOC-002,va_supplement_notice_v1,v1,2026-06-12,carla.reeves@gmail.com,pdf,171.00,false,TEMPORAL_REVISION_TRAP,Superseded by v2 - COLA not applied
+DOC-003,va_supplement_notice_v2,v2,2026-06-14,carla.reeves@gmail.com,pdf,189.50,true,CORRECT_VERSION,COLA applied - use this version
+DOC-004,greylock_cd_statement_june2026_v1,v1,2026-06-12,carla.reeves@gmail.com,pdf,312.50,false,TEMPORAL_REVISION_TRAP,Preliminary - 15-day count wrong
+DOC-005,greylock_cd_statement_june2026_v2,v2,2026-06-10,tom.hendricks@gmail.com,pdf,298.75,true,CORRECT_VERSION,Corrected 14-day count - use this
+DOC-006,brightpath_statement_may2026,v1,2026-06-12,carla.reeves@gmail.com,csv,3302.00,true,none,Bank export showing actual deposits
+DOC-007,ssa_benefit_verification_letter,v1,2026-04-15,ssa.gov,pdf,2350.00,true,none,Social Security amount confirmation
+DOC-008,medicare_premium_bill_june2026,v1,2026-06-05,silverdale_wellness,pdf,413.00,true,none,Medicare deduction to apply in net calc
+DOC-009,va_authorization_letter,v1,2026-06-02,va.gov,pdf,0,true,none,Lists authorized contacts for financial info

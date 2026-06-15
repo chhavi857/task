@@ -1,0 +1,30 @@
+KESTREL HEALTHCARE — PATIENT PORTAL
+Appointment Summary — Dr. Richard Huang, MD (Primary Care)
+
+Patient: Ronald J. Andrade
+Date: April 22, 2026
+Visit Type: Routine Quarterly Check (In-person)
+
+VITALS:
+Blood Pressure: 134/82 (well controlled on Losartan 50mg)
+Weight: 187 lbs
+Pulse Oximetry: 97%
+Peak Flow: 320 L/min
+
+ASSESSMENTS:
+1. COPD (Mild-Moderate) — Stable. FEV1 68% predicted as of December 2025. Continue Spiriva daily.
+   Note: Cold weather remains a trigger. Patient doing well with walking regimen.
+2. Hypertension — Well controlled. Continue Losartan 50mg daily.
+3. Arthralgia, right knee — Improving. PT completed January 2026. Using cane on bad mornings.
+4. Bereavement — Not seeking formal therapy. Monitoring sleep quality.
+
+MEDICATIONS:
+- Spiriva (tiotropium) 18mcg — 1 puff daily via HandiHaler
+- Ventolin (albuterol) 90mcg — as needed rescue inhaler
+- Losartan Potassium 50mg — 1 tablet daily
+
+LAB ORDERS: CBC, CMP, HbA1c — fasting labs at next visit
+Next Appointment: July 22, 2026 at 2:00 PM
+
+Kestrel Healthcare, 1600 Tully Road, San Jose, CA 95122
+(408) 555-0783
